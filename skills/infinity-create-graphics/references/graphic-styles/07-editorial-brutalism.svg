@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+<rect width="1200" height="900" fill="#F3F0E8"/>
+<rect x="64" y="64" width="1072" height="772" fill="none" stroke="#171717" stroke-width="3"/>
+<text x="92" y="120" font-family="Arial,sans-serif" font-size="20" letter-spacing="4" fill="#171717">INDEPENDENT DESIGN STUDY / 07</text>
+<text x="1100" y="120" text-anchor="end" font-family="Arial,sans-serif" font-size="18" letter-spacing="2" fill="#171717">EDITORIAL SYSTEM</text>
+<rect x="92" y="156" width="1016" height="10" fill="#171717"/>
+<text x="86" y="390" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="174" letter-spacing="-12" fill="#171717">EDITORIAL</text>
+<text x="86" y="560" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="174" letter-spacing="-10" fill="#171717">BRUTALISM</text>
+<rect x="92" y="610" width="230" height="126" fill="#1749D1"/>
+<text x="112" y="666" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">FORM</text>
+<text x="112" y="704" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">FOLLOWS</text>
+<text x="350" y="655" font-family="Arial,sans-serif" font-size="23" fill="#171717">A collision of editorial hierarchy</text>
+<text x="350" y="691" font-family="Arial,sans-serif" font-size="23" fill="#171717">and uncompromising graphic structure.</text>
+<text x="350" y="742" font-family="Courier New,monospace" font-size="17" letter-spacing="2" fill="#171717">GRID / CONTRAST / SCALE / TENSION</text>
+<path d="M920 610H1108V736H920Z" fill="none" stroke="#171717" stroke-width="3"/>
+<path d="M920 610L1108 736M1108 610L920 736" stroke="#171717" stroke-width="3"/>
+<text x="92" y="794" font-family="Courier New,monospace" font-size="16" letter-spacing="2" fill="#171717">OVERSIZED TYPE — HARD EDGES — ASYMMETRIC BALANCE</text>
+</svg>
