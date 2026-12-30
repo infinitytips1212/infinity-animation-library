@@ -1,29 +1,29 @@
 # Infinity Create Graphics
 
-An original graphic-design skill for creating posters, editorial graphics, covers, social visuals, and typographic compositions.
+An original graphic-design skill with a visual reference gallery for creating posters, editorial graphics, covers, social visuals, and typographic compositions.
 
 ## Install
-
-From the repository root, use the skill installer supported by your agent environment, or copy this folder into the agent's skills directory.
-
-Example with the Skills CLI:
 
 ```bash
 npx skills add infinitytips1212/infinity-animation-library --skill infinity-create-graphics
 ```
 
-## What it helps create
+## What's included
 
-- Editorial and typographic posters
-- Social media campaign graphics
-- Magazine-style covers
-- Event and sports graphics
-- Technical and data-led compositions
-- Botanical, archival, photographic, geometric, and collage-led visuals
+- `SKILL.md` — design workflow, art-direction guidance, and quality-control rules.
+- `references/README.md` — browsable visual reference gallery.
+- `references/graphic-styles/` — six original SVG visual studies:
+  - Swiss editorial
+  - Botanical archive
+  - Brutalist typography
+  - Industrial technical sheet
+  - Experimental collage
+  - Sports and performance data
+- `ATTRIBUTION.md` — inspiration and attribution note.
 
-## Workflow
+## How the visual references work
 
-The skill moves from brief extraction to art direction, composition planning, production, and quality control. It emphasizes accurate copy, original layouts, typography, legibility, and respect for asset licensing.
+The skill instructs the agent to open the gallery and inspect the most relevant SVG before designing. The SVGs demonstrate composition principles; they are not templates to copy. User-supplied brand guides and references always take priority.
 
 ## Inspiration
 
