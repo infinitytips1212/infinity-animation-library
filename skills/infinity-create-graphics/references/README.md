@@ -34,6 +34,18 @@ Use for layered image fragments, paper-like planes, bold cropping, and controlle
 
 Use for large statistics, structured metrics, directional movement, and data hierarchy.
 
+### 07 — Editorial brutalism
+
+![Editorial brutalism reference](graphic-styles/07-editorial-brutalism.svg)
+
+Use for magazine-like hierarchy combined with hard graphic blocks, oversized type, and asymmetric tension.
+
+### 08 — Typographic expression
+
+![Typographic expression reference](graphic-styles/08-typographic-expression.svg)
+
+Use when letterforms are the primary visual subject; build impact through scale, rhythm, repetition, and spacing.
+
 ## How to use these references
 
 1. Open the relevant SVG and inspect its composition.
