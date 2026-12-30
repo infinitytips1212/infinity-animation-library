@@ -12,13 +12,15 @@ npx skills add infinitytips1212/infinity-animation-library --skill infinity-crea
 
 - `SKILL.md` — design workflow, art-direction guidance, and quality-control rules.
 - `references/README.md` — browsable visual reference gallery.
-- `references/graphic-styles/` — six original SVG visual studies:
+- `references/graphic-styles/` — eight original SVG visual studies:
   - Swiss editorial
   - Botanical archive
   - Brutalist typography
   - Industrial technical sheet
   - Experimental collage
   - Sports and performance data
+  - Editorial brutalism
+  - Typographic expression
 - `ATTRIBUTION.md` — inspiration and attribution note.
 
 ## How the visual references work
