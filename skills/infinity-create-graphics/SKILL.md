@@ -7,6 +7,12 @@ description: "Create polished, production-ready posters, editorial graphics, soc
 
 Create a single, intentional graphic composition with strong art direction, accurate copy, controlled typography, and a clear visual hierarchy. This skill is an original Infinity Tips workflow informed by contemporary graphic-design practice.
 
+## Visual reference library
+
+Before choosing an art direction, consult [the Visual Reference Gallery](references/README.md). It contains original SVG reference plates in `references/graphic-styles/`. Open the most relevant plate and use it to understand the visual system: composition, grid, hierarchy, typography, palette, spacing, and image treatment.
+
+The plates are visual guidance, not templates to copy. Translate their design principles into a fresh composition suited to the user's brief. Do not force a reference style when the user has supplied a different visual direction.
+
 ## Core workflow
 
 1. **Identify the deliverable**
@@ -20,7 +26,7 @@ Create a single, intentional graphic composition with strong art direction, accu
    - Never invent names, statistics, dates, quotes, prices, affiliations, or factual claims. Use clearly marked placeholders or ask one focused question when essential information is missing.
 
 3. **Choose one art direction**
-   Select one dominant visual system. Do not blend unrelated styles just to make the design look more elaborate.
+   Select one dominant visual system. Use the reference gallery as a starting point, then adapt it to the brief.
    - **Botanical archive:** specimen-led imagery, restrained serif typography, archival labels, paper texture.
    - **Modern Swiss editorial:** asymmetric grid, disciplined alignment, strong grotesk typography, generous negative space.
    - **Japanese-inspired minimalism:** reduced palette, deliberate empty space, precise vertical or horizontal type; verify all non-Latin text.
